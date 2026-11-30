@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img">
+  <title>Futsal</title>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b4332"/>
+      <stop offset="1" stop-color="#2d6a4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#fond)"/>
+  <circle cx="80" cy="60" r="110" fill="#ffffff" opacity="0.08"/>
+  <circle cx="540" cy="320" r="140" fill="#ffffff" opacity="0.08"/>
+  <circle cx="500" cy="70" r="26" fill="#f2b134" opacity="0.9"/>
+  <rect x="60" y="60" width="480" height="240" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.7"/>
+  <path d="M300 60 V300" stroke="#ffffff" stroke-width="5" opacity="0.7"/>
+  <circle cx="300" cy="180" r="70" fill="#ffffff"/>
+  <path d="M300 150 l28 20 l-11 33 h-34 l-11 -33 Z" fill="#14213d"/>
+  <path d="M300 150 V112 M328 170 l36 -12 M317 203 l22 30 M283 203 l-22 30 M272 170 l-36 -12" stroke="#14213d" stroke-width="6"/>
+</svg>

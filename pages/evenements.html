@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catalogue des événements du campus : recherchez, filtrez par catégorie et réservez vos places sur CampusLive.">
+    <title>CampusLive | Événements et réservations</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+    <header class="entete">
+        <div class="entete-contenu">
+            <a class="logo" href="../index.html">Campus<span>Live</span></a>
+            <div class="entete-boutons">
+                <button type="button" id="btn-theme" class="btn btn-contour">Changer de thème</button>
+                <button type="button" id="btn-menu" class="btn btn-contour btn-menu" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+            </div>
+            <nav aria-label="Menu principal">
+                <ul class="menu" id="menu-principal">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a class="actif" href="evenements.html" aria-current="page">Événements</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="proposer.html">Proposer</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenu">
+
+        <h1>Les événements du campus</h1>
+        <p class="intro">Cherchez un événement, filtrez par catégorie puis réservez. <strong>4 billets maximum</strong> par événement.</p>
+
+        <div class="page-evenements">
+
+            <!-- Catalogue : les cartes sont créées par JavaScript dans #catalogue -->
+            <section class="zone-catalogue" aria-labelledby="titre-catalogue">
+                <h2 id="titre-catalogue">Catalogue</h2>
+
+                <div class="outils">
+                    <label for="recherche">Rechercher un événement</label>
+                    <input type="search" id="recherche" placeholder="Exemple : hackathon">
+
+                    <div class="filtres" id="filtres">
+                        <button type="button" class="btn-filtre actif" data-categorie="Tous">Tous</button>
+                        <button type="button" class="btn-filtre" data-categorie="Technologie">Technologie</button>
+                        <button type="button" class="btn-filtre" data-categorie="Culture">Culture</button>
+                        <button type="button" class="btn-filtre" data-categorie="Sport">Sport</button>
+                        <button type="button" class="btn-filtre" data-categorie="Carrière">Carrière</button>
+                    </div>
+
+                    <p id="compteur" class="compteur" aria-live="polite"></p>
+                </div>
+
+                <p id="message-reservation" class="message cachee" role="status"></p>
+
+                <div class="grille" id="catalogue"></div>
+            </section>
+
+            <!-- Panneau « Mes réservations » rempli par JavaScript -->
+            <section class="panneau" id="mes-reservations" aria-labelledby="titre-reservations">
+                <h2 id="titre-reservations">Mes réservations</h2>
+                <ul class="liste-reservations" id="liste-reservations"></ul>
+                <p class="total">
+                    Total : <strong><span id="total-prix">0.00</span> DT</strong><br>
+                    Billets : <strong><span id="total-billets">0</span></strong>
+                </p>
+                <button type="button" id="btn-imprimer" class="btn btn-contour">Imprimer ma liste</button>
+                <p class="aide">Astuce : la touche Échap vide la liste et rend les places.</p>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="pied">
+        <div class="contenu">
+            <p>&copy; 2026 CampusLive · Bureau des clubs, ISET Bizerte</p>
+            <p>Une question ? <a href="mailto:clubs@campuslive.tn">clubs@campuslive.tn</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

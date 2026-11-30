@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CampusLive : la billetterie des clubs de l'ISET Bizerte. Découvrez les événements du campus et réservez vos places.">
+    <title>CampusLive | Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header class="entete">
+        <div class="entete-contenu">
+            <a class="logo" href="index.html">Campus<span>Live</span></a>
+            <div class="entete-boutons">
+                <button type="button" id="btn-theme" class="btn btn-contour">Changer de thème</button>
+                <button type="button" id="btn-menu" class="btn btn-contour btn-menu" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+            </div>
+            <nav aria-label="Menu principal">
+                <ul class="menu" id="menu-principal">
+                    <li><a class="actif" href="index.html" aria-current="page">Accueil</a></li>
+                    <li><a href="pages/evenements.html">Événements</a></li>
+                    <li><a href="pages/quiz.html">Quiz</a></li>
+                    <li><a href="pages/proposer.html">Proposer</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="bandeau">
+            <div class="bandeau-texte">
+                <p class="bandeau-surtitre">La billetterie des clubs de l'ISET Bizerte</p>
+                <h1>Tous les événements du campus, au même endroit</h1>
+                <p>Conférences, hackathons, tournois, ateliers et soirées culturelles : trouvez votre événement et réservez vos places avant que la salle soit pleine.</p>
+                <p class="bandeau-liens">
+                    <a class="btn btn-accent" href="pages/evenements.html">Voir les événements</a>
+                    <a class="lien-clair" href="#programme">Programme de la semaine</a>
+                </p>
+            </div>
+        </section>
+
+        <section class="section contenu" id="presentation">
+            <h2>CampusLive, c'est quoi ?</h2>
+            <div class="presentation">
+                <div>
+                    <p class="intro">Jusqu'ici, les annonces des clubs circulaient par messages dispersés et les inscriptions se faisaient <em>à la main</em>. Résultat : des salles pleines avant que tout le monde ait pu réserver.</p>
+                    <p>CampusLive rassemble <strong>tous les événements des clubs</strong> dans un seul catalogue. Vous voyez les places restantes en temps réel, vous réservez <strong>jusqu'à 4 billets par événement</strong> et le total en dinars se calcule tout seul.</p>
+                    <h3>Comment réserver en 3 étapes</h3>
+                    <ol class="etapes">
+                        <li><strong>Parcourez</strong> le catalogue et filtrez par catégorie.</li>
+                        <li><strong>Cliquez sur « Réserver »</strong> sur l'événement qui vous plaît.</li>
+                        <li><strong>Vérifiez</strong> votre liste « Mes réservations » et le total à payer.</li>
+                    </ol>
+                </div>
+                <img src="images/campus.svg" alt="Dessin du bâtiment principal du campus sous un ciel étoilé" width="600" height="360">
+            </div>
+        </section>
+
+        <section class="section contenu" id="a-la-une">
+            <h2>À la une cette semaine</h2>
+            <div class="grille">
+                <article class="carte">
+                    <img src="images/hackathon.svg" alt="Ordinateur portable affichant du code pour le hackathon" width="600" height="360">
+                    <div class="carte-corps">
+                        <p class="carte-categorie">Technologie</p>
+                        <h3>Hackathon ISET Code Night</h3>
+                        <p>Samedi 21 novembre · Salle B12</p>
+                        <p class="carte-prix">5.00 DT</p>
+                    </div>
+                </article>
+                <article class="carte">
+                    <img src="images/theatre.svg" alt="Scène de théâtre avec rideaux rouges et note de musique" width="600" height="360">
+                    <div class="carte-corps">
+                        <p class="carte-categorie">Culture</p>
+                        <h3>Soirée Théâtre et Musique</h3>
+                        <p>Jeudi 19 novembre · Salle polyvalente</p>
+                        <p class="carte-prix">10.00 DT</p>
+                    </div>
+                </article>
+                <article class="carte">
+                    <img src="images/course.svg" alt="Piste de course avec drapeau d'arrivée" width="600" height="360">
+                    <div class="carte-corps">
+                        <p class="carte-categorie">Sport</p>
+                        <h3>Course du Campus 5 km</h3>
+                        <p>Dimanche 22 novembre · Parcours du campus</p>
+                        <p class="carte-prix">Gratuit</p>
+                    </div>
+                </article>
+            </div>
+            <p class="centre"><a class="btn" href="pages/evenements.html">Réserver mes places</a></p>
+        </section>
+
+        <section class="section contenu" id="programme">
+            <h2>Programme de la semaine</h2>
+            <div class="tableau-defilant">
+                <table>
+                    <thead>
+                        <tr>
+                            <th rowspan="2" scope="col">Jour</th>
+                            <th rowspan="2" scope="col">Horaire</th>
+                            <th colspan="2" scope="colgroup">Détails</th>
+                        </tr>
+                        <tr>
+                            <th scope="col">Événement</th>
+                            <th scope="col">Lieu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Lundi</td>
+                            <td>14h00 – 16h00</td>
+                            <td>Conférence Intelligence Artificielle</td>
+                            <td>Amphi A</td>
+                        </tr>
+                        <tr>
+                            <td>Mercredi</td>
+                            <td>15h00 – 17h00</td>
+                            <td>Atelier CV et Entretien</td>
+                            <td>Salle C3</td>
+                        </tr>
+                        <tr>
+                            <td>Jeudi</td>
+                            <td>18h00 – 20h00</td>
+                            <td>Soirée Théâtre et Musique</td>
+                            <td>Salle polyvalente</td>
+                        </tr>
+                        <!-- Le hackathon dure deux créneaux : rowspan="2" -->
+                        <tr>
+                            <td rowspan="2">Samedi</td>
+                            <td>09h00 – 11h00</td>
+                            <td rowspan="2">Hackathon ISET Code Night</td>
+                            <td rowspan="2">Salle B12</td>
+                        </tr>
+                        <tr>
+                            <td>11h00 – 13h00</td>
+                        </tr>
+                        <tr>
+                            <td>Dimanche</td>
+                            <td>08h00 – 10h00</td>
+                            <td>Course du Campus 5 km</td>
+                            <td>Parcours du campus</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pied">
+        <div class="contenu">
+            <p>&copy; 2026 CampusLive · Bureau des clubs, ISET Bizerte</p>
+            <p>Une question ? <a href="mailto:clubs@campuslive.tn">clubs@campuslive.tn</a></p>
+            <p class="sources">Sources des images : illustrations originales réalisées par l'équipe du projet (fichiers SVG du dossier images/).</p>
+        </div>
+    </footer>
+
+</body>
+</html>

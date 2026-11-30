@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quiz CampusLive : répondez à 4 questions pour découvrir la catégorie d'événement qui vous correspond.">
+    <title>CampusLive | Quiz : quel événement est fait pour toi ?</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+    <header class="entete">
+        <div class="entete-contenu">
+            <a class="logo" href="../index.html">Campus<span>Live</span></a>
+            <div class="entete-boutons">
+                <button type="button" id="btn-theme" class="btn btn-contour">Changer de thème</button>
+                <button type="button" id="btn-menu" class="btn btn-contour btn-menu" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+            </div>
+            <nav aria-label="Menu principal">
+                <ul class="menu" id="menu-principal">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="evenements.html">Événements</a></li>
+                    <li><a class="actif" href="quiz.html" aria-current="page">Quiz</a></li>
+                    <li><a href="proposer.html">Proposer</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenu contenu-etroit">
+
+        <h1>Quel événement est fait pour toi ?</h1>
+        <p class="intro">Réponds aux <strong>4 questions</strong> : chaque réponse correspond à une catégorie d'événement.</p>
+
+        <section aria-labelledby="titre-quiz">
+            <h2 id="titre-quiz">Le quiz</h2>
+
+            <form id="form-quiz" class="formulaire">
+
+                <fieldset>
+                    <legend>1. Comment aimes-tu passer ton samedi ?</legend>
+                    <div class="option">
+                        <input type="radio" name="q1" id="q1-technologie" value="Technologie">
+                        <label for="q1-technologie">Coder un petit projet ou bricoler un gadget</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q1" id="q1-culture" value="Culture">
+                        <label for="q1-culture">Voir un film, une pièce ou un concert</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q1" id="q1-sport" value="Sport">
+                        <label for="q1-sport">Faire un match avec des amis</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q1" id="q1-carriere" value="Carrière">
+                        <label for="q1-carriere">Améliorer mon CV ou découvrir des entreprises</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Dans un travail de groupe, tu es plutôt…</legend>
+                    <div class="option">
+                        <input type="radio" name="q2" id="q2-culture" value="Culture">
+                        <label for="q2-culture">Celui qui soigne la présentation et raconte l'histoire</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q2" id="q2-sport" value="Sport">
+                        <label for="q2-sport">Celui qui motive l'équipe et donne le rythme</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q2" id="q2-technologie" value="Technologie">
+                        <label for="q2-technologie">Celui qui règle les problèmes techniques</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q2" id="q2-carriere" value="Carrière">
+                        <label for="q2-carriere">Celui qui organise le planning et pense à la suite</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Quel club rejoindrais-tu en premier ?</legend>
+                    <div class="option">
+                        <input type="radio" name="q3" id="q3-sport" value="Sport">
+                        <label for="q3-sport">Le club sportif</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q3" id="q3-carriere" value="Carrière">
+                        <label for="q3-carriere">Le club entrepreneuriat et insertion professionnelle</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q3" id="q3-technologie" value="Technologie">
+                        <label for="q3-technologie">Le club robotique et programmation</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q3" id="q3-culture" value="Culture">
+                        <label for="q3-culture">Le club théâtre, musique ou cinéma</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. Qu'attends-tu surtout d'un événement ?</legend>
+                    <div class="option">
+                        <input type="radio" name="q4" id="q4-carriere" value="Carrière">
+                        <label for="q4-carriere">Rencontrer des professionnels et trouver un stage</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q4" id="q4-technologie" value="Technologie">
+                        <label for="q4-technologie">Apprendre une nouvelle technologie</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q4" id="q4-culture" value="Culture">
+                        <label for="q4-culture">Vivre une émotion et découvrir une œuvre</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q4" id="q4-sport" value="Sport">
+                        <label for="q4-sport">Me dépenser et relever un défi</label>
+                    </div>
+                </fieldset>
+
+                <div class="boutons">
+                    <button type="button" id="btn-resultat" class="btn">Voir mon résultat</button>
+                    <button type="button" id="btn-recommencer" class="btn btn-contour">Recommencer</button>
+                </div>
+            </form>
+
+            <!-- Zone de résultat remplie par JavaScript -->
+            <p id="resultat-quiz" class="message cachee" role="status"></p>
+            <p id="lien-catalogue" class="cachee"><a class="btn btn-accent" href="evenements.html">Voir le catalogue</a></p>
+        </section>
+
+    </main>
+
+    <footer class="pied">
+        <div class="contenu">
+            <p>&copy; 2026 CampusLive · Bureau des clubs, ISET Bizerte</p>
+            <p>Une question ? <a href="mailto:clubs@campuslive.tn">clubs@campuslive.tn</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

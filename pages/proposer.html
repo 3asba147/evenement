@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clubs de l'ISET Bizerte : proposez un nouvel événement à CampusLive grâce au formulaire en ligne.">
+    <title>CampusLive | Proposer un événement</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+    <header class="entete">
+        <div class="entete-contenu">
+            <a class="logo" href="../index.html">Campus<span>Live</span></a>
+            <div class="entete-boutons">
+                <button type="button" id="btn-theme" class="btn btn-contour">Changer de thème</button>
+                <button type="button" id="btn-menu" class="btn btn-contour btn-menu" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+            </div>
+            <nav aria-label="Menu principal">
+                <ul class="menu" id="menu-principal">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="evenements.html">Événements</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a class="actif" href="proposer.html" aria-current="page">Proposer</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenu contenu-etroit">
+
+        <h1>Proposer un événement</h1>
+        <p class="intro">Votre club organise quelque chose ? Décrivez votre projet : le bureau des clubs vous répondra par e-mail. <em>Tous les champs sont obligatoires.</em></p>
+
+        <section aria-labelledby="titre-formulaire">
+            <h2 id="titre-formulaire">Votre proposition</h2>
+
+            <form id="form-proposer" class="formulaire" novalidate>
+
+                <div class="champ">
+                    <label for="nom">Nom de l'organisateur</label>
+                    <input type="text" id="nom" name="nom" autocomplete="name">
+                    <span class="texte-erreur" id="erreur-nom"></span>
+                </div>
+
+                <div class="champ">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="prenom.nom@exemple.tn">
+                    <span class="texte-erreur" id="erreur-email"></span>
+                </div>
+
+                <div class="champ">
+                    <label for="telephone">Téléphone (8 chiffres)</label>
+                    <input type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder="22123456">
+                    <span class="texte-erreur" id="erreur-telephone"></span>
+                </div>
+
+                <div class="champ">
+                    <label for="participants">Nombre de participants attendus (10 à 300)</label>
+                    <input type="number" id="participants" name="participants" min="10" max="300">
+                    <span class="texte-erreur" id="erreur-participants"></span>
+                </div>
+
+                <div class="champ">
+                    <label for="type">Type d'événement</label>
+                    <select id="type" name="type">
+                        <option value="">-- Choisir un type --</option>
+                        <option value="Conférence">Conférence</option>
+                        <option value="Atelier">Atelier</option>
+                        <option value="Hackathon">Hackathon</option>
+                        <option value="Tournoi">Tournoi sportif</option>
+                        <option value="Soirée">Soirée culturelle</option>
+                    </select>
+                    <span class="texte-erreur" id="erreur-type"></span>
+                </div>
+
+                <div class="champ">
+                    <fieldset id="format">
+                        <legend>Format</legend>
+                        <div class="option">
+                            <input type="radio" name="format" id="format-presentiel" value="Présentiel">
+                            <label for="format-presentiel">Présentiel</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="format" id="format-en-ligne" value="En ligne">
+                            <label for="format-en-ligne">En ligne</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" name="format" id="format-hybride" value="Hybride">
+                            <label for="format-hybride">Hybride</label>
+                        </div>
+                    </fieldset>
+                    <span class="texte-erreur" id="erreur-format"></span>
+                </div>
+
+                <div class="champ">
+                    <label for="description">Description (20 caractères minimum)</label>
+                    <textarea id="description" name="description" rows="5"></textarea>
+                    <span class="texte-erreur" id="erreur-description"></span>
+                </div>
+
+                <div class="champ">
+                    <div class="option">
+                        <input type="checkbox" id="conditions" name="conditions">
+                        <label for="conditions">J'accepte les conditions d'organisation du bureau des clubs</label>
+                    </div>
+                    <span class="texte-erreur" id="erreur-conditions"></span>
+                </div>
+
+                <div class="boutons">
+                    <button type="submit" class="btn">Envoyer ma proposition</button>
+                    <button type="reset" class="btn btn-contour">Effacer</button>
+                </div>
+            </form>
+
+            <!-- Message de succès affiché par JavaScript -->
+            <p id="message-formulaire" class="message cachee" role="status"></p>
+        </section>
+
+    </main>
+
+    <footer class="pied">
+        <div class="contenu">
+            <p>&copy; 2026 CampusLive · Bureau des clubs, ISET Bizerte</p>
+            <p>Une question ? <a href="mailto:clubs@campuslive.tn">clubs@campuslive.tn</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

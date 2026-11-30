@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img">
+  <title>Course du campus</title>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e76f51"/>
+      <stop offset="1" stop-color="#8d2f1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#fond)"/>
+  <circle cx="80" cy="60" r="110" fill="#ffffff" opacity="0.08"/>
+  <circle cx="540" cy="320" r="140" fill="#ffffff" opacity="0.08"/>
+  <circle cx="500" cy="70" r="26" fill="#f2b134" opacity="0.9"/>
+  <ellipse cx="300" cy="215" rx="230" ry="95" fill="none" stroke="#ffffff" stroke-width="26" opacity="0.9"/>
+  <ellipse cx="300" cy="215" rx="230" ry="95" fill="none" stroke="#14213d" stroke-width="3" stroke-dasharray="14 12"/>
+  <path d="M300 60 V215" stroke="#ffffff" stroke-width="7"/>
+  <path d="M300 62 H380 L362 90 L380 118 H300 Z" fill="#14213d"/>
+  <path d="M300 62 h20 v14 h-20 Z M340 62 h20 v14 h-20 Z M320 76 h20 v14 h-20 Z M300 90 h20 v14 h-20 Z M340 90 h20 v14 h-20 Z" fill="#ffffff"/>
+</svg>

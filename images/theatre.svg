@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img">
+  <title>Théâtre et musique</title>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d1a2b"/>
+      <stop offset="1" stop-color="#14213d"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#fond)"/>
+  <circle cx="80" cy="60" r="110" fill="#ffffff" opacity="0.08"/>
+  <circle cx="540" cy="320" r="140" fill="#ffffff" opacity="0.08"/>
+  <circle cx="500" cy="70" r="26" fill="#f2b134" opacity="0.9"/>
+  <path d="M0 0 H130 C120 130 90 250 40 360 H0 Z" fill="#b42318"/>
+  <path d="M600 0 H470 C480 130 510 250 560 360 H600 Z" fill="#b42318"/>
+  <rect x="120" y="290" width="360" height="24" rx="6" fill="#ffffff" opacity="0.9"/>
+  <path d="M270 240 V120 L360 100 V220" fill="none" stroke="#f2b134" stroke-width="10" stroke-linejoin="round"/>
+  <ellipse cx="248" cy="242" rx="26" ry="20" fill="#f2b134"/><ellipse cx="338" cy="222" rx="26" ry="20" fill="#f2b134"/>
+</svg>
